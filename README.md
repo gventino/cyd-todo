@@ -1,5 +1,7 @@
 # cyd-todo
 
+indexed at [s0lness/awesome-esp32](https://github.com/s0lness/awesome-esp32) 🥳
+
 **A to-do list that plays like an RPG, on a cheap gadget for your desk: the ESP32 "Cheap Yellow Display" (CYD).** Your tasks are *quests*: finish one, earn XP, level up. A calendar holds your events. A small server at home keeps everything in one SQLite file, and **nothing is ever typed on the tiny screen**: you write on your phone.
 
 [![License: MIT](https://img.shields.io/github/license/gventino/cyd-todo)](LICENSE) ![ESP32](https://img.shields.io/badge/ESP32-CYD-blue) ![Rust server](https://img.shields.io/badge/server-Rust%20%2B%20SQLite-orange) ![C99 firmware](https://img.shields.io/badge/firmware-C99-lightgrey)
